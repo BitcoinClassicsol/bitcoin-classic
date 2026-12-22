@@ -1,0 +1,130 @@
+:root {
+  color-scheme: light;
+  --paper: #f7f6ee;
+  --ink: #0b392f;
+  --muted: #53695f;
+  --line: #d7ddd1;
+  --link: #076353;
+  --ivory: #f9f4df;
+  font: 16px/1.45 "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+* { box-sizing: border-box }
+body, h1, h2, h3, dl, dd, p { margin: 0 }
+body { min-height: 100vh; display: flex; flex-direction: column }
+.wrap { width: min(1100px, 92%); margin-inline: auto }
+main { flex: 1 }
+a { text-decoration: none; color: var(--link) }
+a:hover { text-decoration: underline; text-underline-offset: 3px }
+a, button { -webkit-tap-highlight-color: transparent }
+button, input { font: inherit }
+button { color: inherit; border: none; cursor: pointer; background: none }
+:focus-visible { outline: 3px solid #c38c2c; outline-offset: 3px }
+[hidden] { display: none !important }
+header .wrap, footer, .wordmark, .toolbar, .pager, .eyebrow, .hashwrap, form {
+  display: flex; align-items: center; gap: 12px;
+}
+header .wrap { padding: 22px 0 }
+.wordmark { color: var(--ink); font: bold 28px/1.2 Georgia, serif; letter-spacing: -.05em }
+.wordmark:hover { text-decoration: none }
+.wordmark img { width: 45px; height: 45px }
+.brand-label { border-left: 1px solid #b4c1b4; padding: 1px 0 1px 20px; margin-left: 9px; color: var(--muted); font-size: 16px }
+.env, .eyebrow, th, .label { font: bold 11px/1.4 "Segoe UI", Arial, sans-serif; letter-spacing: .12em; text-transform: uppercase }
+.env { margin-left: auto; border: 1px solid #b1bfae; background: #e7ebdf; padding: 6px 13px; border-radius: 4px }
+.hero {
+  isolation: isolate; overflow: hidden; position: relative; padding: 32px 44px 37px;
+  border-radius: 12px; color: var(--ivory); background: linear-gradient(120deg, #0a372d, #0e4b3e);
+}
+.hero::before, .hero::after { content: ""; position: absolute; inset: 0; z-index: -1 }
+.hero::before {
+  background: repeating-radial-gradient(ellipse 260px 72px at 62% -10%, transparent 0 5px, #bdd5a625 5px 6px, transparent 6px 8px);
+  mask-image: linear-gradient(110deg, transparent, black 43%, transparent 80%);
+  transform: rotate(-14deg) scale(1.8);
+}
+.hero::after { border: 1px solid #dce3b645; inset: 7px; border-radius: 6px }
+.hero-body { display: flex; align-items: flex-end; justify-content: space-between; margin-bottom: 25px; gap: 12px }
+.eyebrow { color: #e5c88e; gap: 9px }
+.eyebrow i { background: currentColor; width: 7px; height: 7px; border-radius: 50%; box-shadow: 0 0 0 4px #ffc55618; margin-left: 4px }
+.eyebrow .live { background: #91e4b7; box-shadow: 0 0 0 4px #91e4b720 }
+h1 { font-size: 16px; margin: 21px 0 4px; font-weight: 400; color: #d9e3d7 }
+.tip, .stats dd { font-family: Georgia, "Times New Roman", serif; font-variant-numeric: lining-nums tabular-nums; letter-spacing: -.03em; line-height: 1 }
+.tip { font-size: clamp(43px, 6vw, 72px) }
+.stats { display: flex; gap: clamp(25px, 6vw, 70px); margin-bottom: 5px }
+.stats div { padding-left: 27px; border-left: 1px solid #d7ddd15c }
+.stats dt { color: #d9e3d7; font-size: 15px }
+.stats dd { margin-top: 13px; font-size: 37px }
+form { padding: 6px 6px 6px 20px; background: #fffef8; color: var(--ink); border-radius: 7px; border: 1px solid var(--ivory) }
+form svg { width: 21px; flex: none }
+form:focus-within { outline: 2px solid #e5c88e; outline-offset: 3px }
+input { width: 100%; min-width: 0; color: inherit; padding: 0; background: transparent; border: none }
+input:focus { outline: none }
+input::placeholder { color: var(--muted); opacity: 1 }
+form button { display: flex; align-items: center; gap: 14px; font-size: 15px; font-weight: 600; padding: 12px 24px; color: var(--ivory); background: var(--ink); border-radius: 4px }
+form button:hover { background: var(--link) }
+#view { margin: 37px 0 40px; outline: none }
+#warning, .message { padding: 20px; border: 1px solid var(--line); background: #fffef8; margin: 20px 0; border-radius: 7px; overflow-wrap: anywhere }
+#warning { color: #863e1e; background: #fdf0dc; border-color: #e1c79e }
+.toolbar { justify-content: space-between; flex-wrap: wrap; margin: 16px 0 }
+h2, h3 { font: normal 31px/1.2 Georgia, serif; letter-spacing: -.035em }
+h3 { font-size: 24px; margin: 28px 0 12px }
+.muted, .back, .pager { font-size: 14px; color: var(--muted) }
+.panel { overflow: hidden; border: 1px solid var(--line); background: #fffef8; border-radius: 8px }
+table { text-align: left; border-spacing: 0; width: 100%; border-collapse: collapse }
+th, td { padding: 13px clamp(10px, 2vw, 24px); white-space: nowrap }
+th { background: #e9ecdf; color: var(--muted) }
+td { font-size: 15px; border-top: 1px solid var(--line); font-variant-numeric: tabular-nums }
+tbody tr:hover { background: #f3f6ec }
+.rows th:last-child, .rows td:last-child { text-align: right }
+.rows td:first-child a, .pager a { font-weight: 600 }
+.hashwrap { min-width: 0; gap: 7px }
+.mono, .hashwrap { font: 14px/1.6 "SFMono-Regular", Consolas, "Liberation Mono", monospace; overflow-wrap: anywhere }
+.copy { padding: 5px; color: var(--muted); border-radius: 4px; display: flex }
+.copy:hover { color: var(--link); background: #e2e9da }
+.copy svg { width: 16px; height: 16px }
+.pager { justify-content: flex-end; margin-top: 15px; gap: 19px }
+.facts > div, .listrow { display: grid; grid-template-columns: 180px 1fr; padding: 15px 20px; gap: 12px; align-items: center; font-size: 15px }
+.facts > div + div, .listrow + .listrow { border-top: 1px solid var(--line) }
+.facts dt, .item-label { color: var(--muted) }
+.facts dd, .listrow > * { min-width: 0; overflow-wrap: anywhere }
+.amount { font-variant-numeric: tabular-nums; font-weight: 600 }
+footer { margin-top: auto; border-top: 1px solid var(--line); justify-content: space-between; font-size: 13px; color: var(--muted); padding: 22px 0; flex-wrap: wrap }
+footer b { margin: 0 5px }
+#toast:empty { display: none }
+#toast { position: fixed; left: 50%; bottom: 20px; transform: translateX(-50%); padding: 10px 18px; border-radius: 6px; background: var(--ink); color: var(--ivory); text-align: center }
+@media (max-width: 800px) {
+  .hero { padding: 26px }
+  .stats { gap: 18px }
+  .stats div { padding-left: 18px }
+  .stats dt { font-size: 14px }
+  .facts > div, .listrow { grid-template-columns: 135px 1fr }
+  .rows .hashcol { display: none }
+}
+@media (max-width: 620px) {
+  header .wrap { padding: 17px 0 }
+  .wordmark { font-size: 23px; gap: 7px }
+  .wordmark img { width: 39px; height: 39px }
+  .brand-label { display: none }
+  .env { font-size: 10px; padding: 5px 9px }
+  .hero { padding: 21px }
+  .hero-body { display: block; margin-bottom: 20px }
+  h1 { margin-top: 17px; font-size: 14px }
+  .tip { font-size: 47px }
+  .stats { margin-top: 17px; display: grid; grid-template-columns: 1fr 1.2fr; gap: 9px; padding-top: 13px; border-top: 1px solid #d7ddd15c }
+  .stats div { border: none; padding: 0 }
+  .stats dt { font-size: 12px }
+  .stats dd { font-size: 27px; margin-top: 5px }
+  form { gap: 5px; padding: 5px 5px 5px 12px }
+  form svg, form button span { display: none }
+  form button { padding: 9px 12px; font-size: 14px }
+  input::placeholder { font-size: 13px }
+  #view { margin-top: 25px }
+  .toolbar { margin: 12px 0; gap: 6px }
+  h2 { font-size: 25px }
+  th { letter-spacing: .05em; font-size: 10px }
+  td { font-size: 13px }
+  .facts > div, .listrow { grid-template-columns: 1fr; gap: 6px; padding: 13px 15px }
+  .mono, .hashwrap { font-size: 13px }
+  .muted, footer { font-size: 12px }
+  footer { gap: 4px; flex-direction: column; align-items: flex-start }
+}

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b392f">
+  <title>Bitcoin Classic · Block explorer</title>
+  <link rel="icon" href="/coin.svg">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header><div class="wrap">
+    <a href="#/" class="wordmark"><img alt="" src="/coin.svg">Bitcoin Classic</a>
+    <div class="brand-label">Block explorer</div>
+    <span class="env">Devnet</span>
+  </div></header>
+  <main class="wrap">
+    <section class="hero" aria-label="Network status">
+      <div class="hero-body">
+        <div>
+          <div class="eyebrow"><i id="lamp"></i><span id="status">Connecting</span></div>
+          <h1>Chain height</h1>
+          <div class="tip" id="tip">—</div>
+        </div>
+        <dl class="stats">
+          <div><dt>Connected peers</dt><dd id="peers">—</dd></div>
+          <div><dt>Pending transactions</dt><dd id="mempool">—</dd></div>
+        </dl>
+      </div>
+      <form id="search" role="search">
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7.5"/><path d="M16 16l6 6"/></svg>
+        <input id="query" type="search" required maxlength="100" spellcheck="false" autocomplete="off" aria-label="Block height, block hash or transaction ID" placeholder="Search by block height, hash or transaction ID">
+        <button type="submit">Search <span aria-hidden="true">→</span></button>
+      </form>
+    </section>
+    <p id="warning" role="alert" hidden></p>
+    <div id="view" tabindex="-1"></div>
+  </main>
+  <footer class="wrap">
+    <span>Bitcoin Classic <b>·</b> Developer network</span>
+    <span>Test coins only. No real funds.</span>
+  </footer>
+  <div id="toast" role="status"></div>
+</body>
+</html>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<circle cx="50" cy="50" r="49" fill="#0b392f"/>
+<g stroke="#f5edcf" fill="none">
+<circle cx="50" cy="50" r="44" stroke-width="3.6" stroke-dasharray="1 2"/>
+<circle cx="50" cy="50" r="40"/><circle cx="50" cy="50" r="37"/>
+<g fill="#f5edcf" stroke="none">
+<path fill-rule="evenodd" d="M22 29h19c15 0 18 15 6 19 16 4 12 23-4 23H22v-3l5-1V33l-5-1zm14 4v13h3c9 0 9-13 0-13zm0 17v17h4c10 0 10-17 0-17z"/>
+<path d="M77 30v12h-3c-3-16-14-13-14 8 0 18 10 25 17 9l3 2c-6 18-29 13-29-11 0-18 13-25 22-20l1-2z" stroke="#0b392f" stroke-width="1.5"/>
+</g>
+<path d="M35 23v5m6-5v5m-6 44v5m6-5v5" stroke-width="3"/>
+</g></svg>
