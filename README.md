@@ -6,6 +6,10 @@
 
 > This is a private development network. Its coins (tBC) have no monetary value. Use fresh test wallets only. No public mainnet, token migration, cross-chain bridge or holder allocation is active.
 
+[Browse the C++ changes](core-changes.diff) · [Download the full source](bitcoin-classic-devnet.tar.gz) · [Download the offline explorer](https://github.com/BitcoinClassicsol/bitcoin-classic/raw/refs/heads/main/Bitcoin-Classic-Explorer.html)
+
+The source archive contains the complete development fork. To keep the project changes easy to review, the repository also exposes the edited source files, launcher, explorer and host tools. The preparation step checks the archive’s SHA-256 and copies those files over the bundled originals in a generated `build-source` directory. Edit files in the repository root and rerun preparation to include your changes. The generated directory is replaced on each run.
+
 ## Run it locally
 
 On Ubuntu 24.04 or Debian 13 with Git installed, run the following commands. The initial C++ build takes several minutes. For a small machine, set `JOBS=1`.
@@ -15,6 +19,8 @@ git clone https://github.com/BitcoinClassicsol/bitcoin-classic.git
 cd bitcoin-classic
 sudo apt-get update
 sudo apt-get install -y build-essential cmake ninja-build pkg-config libboost-dev libevent-dev libsqlite3-dev python3
+python3 prepare.py
+cd build-source
 JOBS=2 bash classic/build.sh
 python3 classic/start.py
 ```
@@ -29,6 +35,8 @@ Leave the terminal open for one new test block per minute. Press **Ctrl+C** to s
 - [Contribute to the fork](CONTRIBUTING.md)
 
 ## Verify the fork
+
+Run these checks from the prepared `build-source` directory. For a direct archive download, use its extracted root instead. The same working directory applies to the Windows and private hosting guides.
 
 ```bash
 python3 classic/genesis.py --check
