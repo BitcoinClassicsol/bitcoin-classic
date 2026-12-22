@@ -1,0 +1,33 @@
+[Unit]
+Description=Bitcoin Classic private development node (test coins only)
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+User=bcdevnet
+Group=bcdevnet
+StateDirectory=bitcoinclassic-devnet
+StateDirectoryMode=0700
+WorkingDirectory=/var/lib/bitcoinclassic-devnet
+ExecStart=/opt/bitcoinclassic-devnet/bitcoinclassicd -datadir=/var/lib/bitcoinclassic-devnet -conf=/etc/bitcoinclassic-devnet/bitcoinclassic.conf -printtoconsole=1 -nodebuglogfile
+UMask=0077
+Restart=on-failure
+RestartSec=15
+TimeoutStopSec=5min
+NoNewPrivileges=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectHome=yes
+ProtectSystem=strict
+ProtectKernelModules=yes
+ProtectKernelTunables=yes
+ProtectControlGroups=yes
+RestrictSUIDSGID=yes
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX AF_NETLINK
+CapabilityBoundingSet=
+IPAddressDeny=any
+IPAddressAllow=localhost @PEER@/32
+
+[Install]
+WantedBy=multi-user.target
