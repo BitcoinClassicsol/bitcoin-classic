@@ -1,0 +1,14 @@
+{
+  "network": "classicdev",
+  "genesis": "004abf2e118a65d6aaca427ba76dcb3e4011241ec96e7a0af86e5d948ab15cbb",
+  "height": 102,
+  "producer_tip": "00ec843601a723d7ebcc36cf75878c04cbd38786320682c3c951b77bdc4a62ef",
+  "receiver_tip": "00ec843601a723d7ebcc36cf75878c04cbd38786320682c3c951b77bdc4a62ef",
+  "transfer_id": "d06cc40ec8d3f3b0610c53d589d84d982b973dcf0572530d67e686a51447ea7f",
+  "confirmed_tBC": 1.0,
+  "verifychain_level": 4,
+  "verified_nodes": 2,
+  "peer_transport": "v2",
+  "explorer_verified": true,
+  "btc_address_rejected": true
+}

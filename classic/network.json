@@ -1,0 +1,32 @@
+{
+  "network": "classicdev",
+  "revision": 1,
+  "unit": "tBC",
+  "live_funds": false,
+  "genesis_hash": "004abf2e118a65d6aaca427ba76dcb3e4011241ec96e7a0af86e5d948ab15cbb",
+  "merkle_root": "3808010bc1c19e784c9fea8b0e055849d7b550e5c58f0d02f95a59f36cdf3f5f",
+  "timestamp": 1797854400,
+  "headline": "21 Dec 2026 | Bitcoin Classic | Open code, independent devnet 1",
+  "block_version": 1,
+  "nonce": 35,
+  "bits": "2000ffff",
+  "header_hex": "0100000000000000000000000000000000000000000000000000000000000000000000005f3fdf6cf3595af9020d8fc5e550b5d74958050e8bea9f4c789ec1c10b010838c014296bffff002023000000",
+  "coinbase_hex": "01000000010000000000000000000000000000000000000000000000000000000000000000ffffffff4704ffff001d01043f3231204465632032303236207c20426974636f696e20436c6173736963207c204f70656e20636f64652c20696e646570656e64656e74206465766e65742031ffffffff0100000000000000000a6a08424320444556203100000000",
+  "genesis_subsidy": 0,
+  "message_start": "c4bcd7a1",
+  "p2p_port": 29443,
+  "rpc_port": 29442,
+  "bech32_hrp": "bcdev",
+  "base58": {
+    "p2pkh": 28,
+    "p2sh": 88,
+    "wif": 156,
+    "xpub": "0451bc1e",
+    "xprv": "0451bce4"
+  },
+  "nominal_spacing_seconds": 60,
+  "fixed_difficulty": true,
+  "halving_interval": 210000,
+  "first_subsidy": 50,
+  "coinbase_maturity": 100
+}
